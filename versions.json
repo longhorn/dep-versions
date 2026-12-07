@@ -43,8 +43,8 @@
   },
   "nfs-ganesha": {
     "repo": "https://github.com/rancher/nfs-ganesha.git",
-    "commit": "d7398d6c4014fc515007ddc76816ffe66ad6dc1c",
-    "tag": "v15.2.0+2",
+    "commit": "8df3af7f09db2f57363da8163d786ce1f9efb9ca",
+    "tag": "v15.2.0+3",
     "description": "NFS-Ganesha is an NFSv3,v4,v4.1 fileserver that runs inside the longhorn-shared-manager pod."
   },
   "ntirpc": {
