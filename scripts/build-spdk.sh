@@ -36,6 +36,9 @@ git submodule update --init
 
 # Modify package dependency script for SLES
 sed -i '/python3-pyelftools/d' ./scripts/pkgdep/sles.sh
+# pip-tools>=7.7 requires pip>=26.2.2, which conflicts with SPDK's "pip<26" cap.
+# Remove this once SPDK allows pip>=26.2.2 or pins pip-tools itself.
+sed -i 's/ pip-tools$/ "pip-tools<7.7"/' ./scripts/pkgdep/helpers.sh
 
 # Install dependencies
 ./scripts/pkgdep.sh --uring
