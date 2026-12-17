@@ -13,8 +13,8 @@
   },
   "spdk": {
     "repo": "https://github.com/longhorn/spdk.git",
-    "commit": "f4213db23034ed15484c38029b62b86155fa9342",
-    "tag": "v26.05.0+12",
+    "commit": "2f24019e4ab1bd19b40daa090512c9a47d6a1f63",
+    "tag": "v26.05.0+13",
     "description": "SPDK is a storage performance development kit."
   },
   "go-spdk-helper": {
